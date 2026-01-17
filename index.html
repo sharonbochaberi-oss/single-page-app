@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WORD INTERACTIVE DICTIONARY.</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>DICTIONARY.</h1>
+    </header>
+
+    <main>
+        <!--dictonary lookup section -->
+        <section id="dictionarySection">
+            <h2>Dictionary Lookup</h2>
+
+            <form id="myForm">
+                <input type="text" 
+                id="textInput" 
+                placeholder="Enter a word" 
+                required
+                >
+
+                <button type="submit">Search</button>
+            </form>
+
+        <!--results will be displayed here -->
+            <section id="result"></section>
+        </section>
+
+        <section id="favoritesSection">
+            <h2>Favorite Words</h2>
+            <ul id="favoritesList">
+                <!-- Favorite words will be listed here -->
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 WORLD INTERACTIVE DICTIONARY.</p>
+    </footer>
+    
+</body>
+</html>
